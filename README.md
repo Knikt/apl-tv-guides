@@ -1,4 +1,4 @@
-# APL TV's public TV guides (private)
+# APL TV's public TV guides
 
 Every 6 hours, GitHub Actions reads the public TV guides of 63 countries (iptv-epg.org, then epg.pw) and sends them,
 made small, to APL TV's data server (`apl-tv-data` on Cloudflare). The screens then ask the server for their

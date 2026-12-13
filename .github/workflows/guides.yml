@@ -1,4 +1,4 @@
-# .github/workflows/guides.yml of the private repository Knikt/apl-tv-guides (a copy of tools/guides of APL TV):
+# .github/workflows/guides.yml of the repository Knikt/apl-tv-guides (a copy of tools/guides of APL TV):
 # every 6 hours, the public TV guides of 63 countries read and sent to APL TV's data server. The server checks GitHub's
 # signature of this run (OpenID Connect: id-token below), so there is no password nor key anywhere.
 name: TV guides
